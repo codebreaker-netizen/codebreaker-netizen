@@ -1,16 +1,64 @@
-## Hi there 👋
+# Hi there 👋, I'm Hardhik B Booshan
 
-<!--
-**codebreaker-netizen/codebreaker-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 About Me
 
-Here are some ideas to get you started:
+* 🔭 I’m currently working on: **CyberSecurity**
+* 🌱 I’m currently learning: **Skills / Technologies**
+* 👯 I’m looking to collaborate on: **Open Source / Ideas**
+* 🤔 I’m looking for help with: **Something specific**
+* 💬 Ask me about: **Topics you know well**
+* 📫 How to reach me: **Email / Social links**
+* ⚡ Fun fact: **Something interesting about you**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+
+* 💻 Languages: `JavaScript` `Python` `C++` `...`
+* 🌐 Frontend: `React` `HTML` `CSS` `...`
+* ⚙️ Backend: `Node.js` `Django` `...`
+* 🗄️ Database: `MongoDB` `MySQL` `...`
+* ☁️ Tools & Platforms: `Git` `Docker` `AWS` `...`
+
+---
+
+### 📊 GitHub Stats
+
+![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=radical)
+
+---
+
+### 🔥 Streak Stats
+
+![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=radical)
+
+---
+
+### 🌟 Top Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=radical)
+
+---
+
+### 📌 Featured Projects
+
+* 🔹 **[Project Name]** – Short description
+* 🔹 **[Project Name]** – Short description
+* 🔹 **[Project Name]** – Short description
+
+---
+
+### 🤝 Connect with Me
+
+* 🌐 Portfolio: [your-website.com]
+* 💼 LinkedIn: [your-linkedin]
+* 🐦 Twitter: [your-twitter]
+
+---
+
+### ☕ Support Me
+
+If you like my work, consider giving a ⭐ to my repositories!
+
+---
+
